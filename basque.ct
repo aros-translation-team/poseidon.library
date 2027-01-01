@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language euskara
+## codeset 0
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Leiho gogaikarriak irekitzen ditu
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Proiektu
+; Project
+;
+MSG_MENU_ABOUT
+Honi buruz...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Itxi
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Ezarpenak
+; Settings
+;
+MSG_MENU_TRIDENT
+Ireki Trident
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+MUI hobespenak
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Poseidon popup leihoak
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Mezuak
+; Messages
+;
+MSG_POPO_HOLD
+Itxaron pixka bat
+; Hold on
+;
+MSG_POPO_SAVE
+Gorde hobespenak
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Itxi
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+USB gailu berri bat hauteman da:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bKONTUZ: Potentzia baxua hauteman da!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bKONTUZ: Gailua hilda dagoela dirudi!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Honi lotuta dago: \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Ez dirudi klase bat ere arduratzen denik (oraindik)!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Ezarri gailuaren hobespenak
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Aldatu gailuaren hobespenak
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Ezarri klasearen hobespenak
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Aldatu klasearen hobespenak
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Desgaitu ataka
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Itzali-piztu ataka
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Popup gehiagorik ez!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Jarraitu
+; Continue
+;
+MSG_POPUP_IGNORE
+Ez ikusi
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bAtaka automatikoki itzali-pizten!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bAtaka automatikoki desgaitzen!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Soldadu ezezaguna
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bKONTUZ: POTENTZIA BAXUA hauteman da\33n\n\nUSB gailuan\n\n\33b%s\33n\n\neta dagoeneko \33bhil egin da\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bKONTUZ: POTENTZIA BAXUA hauteman da\33n\n\nUSB gailuan\n\n\33b%s\33n\n\neta horrek akatsak eragin ditzake!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bKONTUZ: GAILUA HILDA!\33n\n\nUSB gailua\n\n\33b%s\33n\n\nageriko arrazoirik gabe hil da!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+USB gailua\n\n\33b%s\33n\n\nkendu da!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+USB gailu bat kendu da,\nbaina ez naiz haren izenaz gogoratzen.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Agur, agur!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Hara!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- Poseidonen popup leihoen hornitzailea\n\nChris Hodgesek idatzia.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Ai, ez!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Arraioa!\n\nAhaleginak eta bi egin ditut Trident kargatzeko,\nbaina nonbait kriptonita zegoen!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

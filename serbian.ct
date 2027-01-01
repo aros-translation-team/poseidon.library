@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language srpski
+## codeset 8
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Otvara dosadne prozore
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Projekat
+; Project
+;
+MSG_MENU_ABOUT
+O programu...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Zatvori
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+PodeÁavanja
+; Settings
+;
+MSG_MENU_TRIDENT
+Otvori Trident
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+MUI podeÁavanja
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Poseidon iskaüuÜi prozori
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Poruke
+; Messages
+;
+MSG_POPO_HOLD
+Saüekaj malo
+; Hold on
+;
+MSG_POPO_SAVE
+Snimi podeÁavanja
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Zatvori
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+Otkriven je novi USB ure–aj:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bUPOZORENJE: Nedovoljno napajanje!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bUPOZORENJE: Izgleda da je ure–aj mrtav!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Vezan je za \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Izgleda da (joÁ) nijedna klasa nije nadleßna!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Podesi ure–aj
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Promeni podeÁavanja ure–aja
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Podesi klasu
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Promeni podeÁavanja klase
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+OnemoguÜi port
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Iskljuüi pa ukljuüi napajanje porta
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Dosta iskaüuÜih prozora!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Nastavi
+; Continue
+;
+MSG_POPUP_IGNORE
+Zanemari
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bAutomatsko iskljuüivanje i ukljuüivanje napajanja porta!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bAutomatsko onemoguÜavanje porta!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Nepoznati vojnik
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bUPOZORENJE: NEDOVOLJNO NAPAJANJE\33n\n\nUSB ure–aja\n\n\33b%s\33n\n\nkoji je veÜ \33bispustio duÁu\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bUPOZORENJE: NEDOVOLJNO NAPAJANJE\33n\n\nUSB ure–aja\n\n\33b%s\33n\n\nTo moße izazvati otkaze!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bUPOZORENJE: MRTAV USB UREDAJ!\33n\n\nUSB ure–aj\n\n\33b%s\33n\n\nispustio je duÁu bez vidljivog razloga!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+USB ure–aj\n\n\33b%s\33n\n\nje uklonjen!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+USB ure–aj je uklonjen,\nali ne mogu da se setim njegovog imena.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+¶ao, Üao!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Gle üuda!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- Poseidonov dobavljaü iskaüuÜih prozora\n\nNapisao Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+O ne!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Do–avola!\n\nDao sam sve od sebe da uüitam Trident,\nali negde je bilo kriptonita!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

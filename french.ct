@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language français
+## codeset 0
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Ouvre des fenêtres casse-pieds
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Projet
+; Project
+;
+MSG_MENU_ABOUT
+À propos...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Fermer
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Réglages
+; Settings
+;
+MSG_MENU_TRIDENT
+Ouvrir Trident
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+Réglages MUI
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Fenêtres de Poseidon
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Messages
+; Messages
+;
+MSG_POPO_HOLD
+Maintenir ouvert
+; Hold on
+;
+MSG_POPO_SAVE
+Enregistrer les préférences
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Fermer
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+Un nouveau périphérique USB a été détecté :\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bATTENTION : alimentation insuffisante détectée !
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bATTENTION : le périphérique semble hors service !
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Il est associé à \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Aucune classe ne semble (encore) s'en charger !
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Définir les préférences du périphérique
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Modifier les préférences du périphérique
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Définir les préférences de la classe
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Modifier les préférences de la classe
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Désactiver le port
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Couper et rétablir l'alimentation du port
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Plus de fenêtres !
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Continuer
+; Continue
+;
+MSG_POPUP_IGNORE
+Ignorer
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bCoupure et rétablissement automatiques de l'alimentation du port !\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bDésactivation automatique du port !\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Soldat inconnu
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bATTENTION : alimentation INSUFFISANTE détectée\33n\n\npour le périphérique USB\n\n\33b%s\33n\n\net il est déjà \33bpassé de vie à trépas\33n !%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bATTENTION : alimentation INSUFFISANTE détectée\33n\n\npour le périphérique USB\n\n\33b%s\33n\n\net cela risque de provoquer des pannes !%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bATTENTION : PÉRIPHÉRIQUE HORS SERVICE !\33n\n\nLe périphérique USB\n\n\33b%s\33n\n\na rendu l'âme sans raison apparente !%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+Le périphérique USB\n\n\33b%s\33n\n\na été retiré !
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+Un périphérique USB a été retiré,\nmais son nom m'échappe.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Salut !
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Sapristi !
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- The Poseidon Popup Provider\n\nÉcrit par Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Oh non !
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Zut !\n\nJ'ai tout fait pour charger Trident,\nmais il devait y avoir de la kryptonite quelque part !
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

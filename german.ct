@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (01.09.2026)
+## language deutsch
+## codeset 0
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Öffnet lästige Fenster
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Projekt
+; Project
+;
+MSG_MENU_ABOUT
+Über...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Schließen
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Einstellungen
+; Settings
+;
+MSG_MENU_TRIDENT
+Trident öffnen
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+MUI-Einstellungen
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Poseidon-Popups
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Meldungen
+; Messages
+;
+MSG_POPO_HOLD
+Offen halten
+; Hold on
+;
+MSG_POPO_SAVE
+Speichern
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Schließen
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+Ein neues USB-Gerät wurde erkannt:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bWARNUNG: Zu geringe Stromversorgung erkannt!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bWARNUNG: Gerät scheint ausgefallen zu sein!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Gebunden an \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Keine Klasse scheint (bisher) zuständig zu sein!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Geräteeinstellungen festlegen
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Geräteeinstellungen ändern
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Klasseneinstellungen festlegen
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Klasseneinstellungen ändern
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Port abschalten
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Port Aus/Ein
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Keine Popups mehr!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Weiter
+; Continue
+;
+MSG_POPUP_IGNORE
+Ignorieren
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bPort wird automatisch aus- und eingeschaltet!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bPort wird automatisch abgeschaltet!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Unbekannter Soldat
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bWARNUNG: Zu geringe Stromversorgung erkannt\33n\n\nam USB-Gerät\n\n\33b%s\33n\n\nund es ist bereits \33bausgefallen\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bWARNUNG: Zu geringe Stromversorgung erkannt\33n\n\nam USB-Gerät\n\n\33b%s\33n\n\nund dies kann zu Fehlern führen!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bWARNUNG: GERÄT AUSGEFALLEN!\33n\n\nUSB-Gerät\n\n\33b%s\33n\n\nist ohne erkennbaren Grund ausgefallen!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+Das USB-Gerät\n\n\33b%s\33n\n\nwurde entfernt!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+Ein USB-Gerät wurde entfernt,\naber ich kann mich nicht an seinen Namen erinnern.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Tschüss!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Potzblitz!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- The Poseidon Popup Provider\n\nGeschrieben von Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Oh nein!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Mist!\n\nIch habe wirklich versucht, Trident zu laden,\naber irgendwo war Kryptonit!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

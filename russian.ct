@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## codeset 2104
+## language russian
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Открывает надоедливые окна
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Проект
+; Project
+;
+MSG_MENU_ABOUT
+О программе...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Закрыть
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Настройки
+; Settings
+;
+MSG_MENU_TRIDENT
+Открыть Trident
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+Настройки Zune
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Уведомления Poseidon
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Сообщения
+; Messages
+;
+MSG_POPO_HOLD
+Погодите
+; Hold on
+;
+MSG_POPO_SAVE
+Сохранить настройки
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Закрыть
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+Обнаружено новое USB-устройство:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bВНИМАНИЕ: Недостаточное питание!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bВНИМАНИЕ: Похоже, устройство вышло из строя!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Привязано к \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Похоже, ни один класс (пока) не взялся за дело!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Настроить устройство
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Изменить настройки устройства
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Настроить класс
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Изменить настройки класса
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Отключить порт
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Перезапустить питание порта
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Хватит окон!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Продолжить
+; Continue
+;
+MSG_POPUP_IGNORE
+Игнорировать
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bАвтоматическое выключение и включение питания порта!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bАвтоматическое отключение порта!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Неизвестный солдат
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bВНИМАНИЕ: НЕДОСТАТОЧНОЕ ПИТАНИЕ\33n\n\nUSB-устройства\n\n\33b%s\33n\n\nкоторое уже \33bиспустило дух\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bВНИМАНИЕ: НЕДОСТАТОЧНОЕ ПИТАНИЕ\33n\n\nUSB-устройства\n\n\33b%s\33n\n\nЭто может привести к сбоям!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bВНИМАНИЕ: УСТРОЙСТВО ВЫШЛО ИЗ СТРОЯ!\33n\n\nUSB-устройство\n\n\33b%s\33n\n\nиспустило дух без видимой причины!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+USB-устройство\n\n\33b%s\33n\n\nотсоединено!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+USB-устройство отсоединено,\nно его название вылетело у меня из головы.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Пока-пока!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Вот те на!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- поставщик всплывающих окон Poseidon\n\nАвтор: Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+О нет!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Вот досада!\n\nЯ изо всех сил пытался загрузить Trident,\nно где-то затесался криптонит!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

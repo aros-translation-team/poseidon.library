@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language nederlands
+## codeset 0
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Opent irritante vensters
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Project
+; Project
+;
+MSG_MENU_ABOUT
+Over...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Sluiten
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Instellingen
+; Settings
+;
+MSG_MENU_TRIDENT
+Trident openen
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+MUI-instellingen
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Poseidon-pop-ups
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Berichten
+; Messages
+;
+MSG_POPO_HOLD
+Even wachten
+; Hold on
+;
+MSG_POPO_SAVE
+Instellingen opslaan
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Sluiten
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+Een nieuw USB-apparaat is gedetecteerd:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bWAARSCHUWING: Onvoldoende stroom gedetecteerd!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bWAARSCHUWING: Het apparaat lijkt dood te zijn!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Het is gekoppeld aan \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Geen klasse lijkt zich (al) verantwoordelijk te voelen!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Apparaatinstellingen instellen
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Apparaatinstellingen wijzigen
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Klasse-instellingen instellen
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Klasse-instellingen wijzigen
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Poort uitschakelen
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Poort uit- en inschakelen
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Geen pop-ups!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Doorgaan
+; Continue
+;
+MSG_POPUP_IGNORE
+Negeren
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bPoort wordt automatisch uit- en ingeschakeld!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bPoort wordt automatisch uitgeschakeld!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Onbekende soldaat
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bWAARSCHUWING: ONVOLDOENDE STROOM gedetecteerd\33n\n\nvoor USB-apparaat\n\n\33b%s\33n\n\nen het heeft de geest al \33bgegeven\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bWAARSCHUWING: ONVOLDOENDE STROOM gedetecteerd\33n\n\nvoor USB-apparaat\n\n\33b%s\33n\n\nen dit kan storingen veroorzaken!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bWAARSCHUWING: DOOD APPARAAT!\33n\n\nUSB-apparaat\n\n\33b%s\33n\n\nheeft zonder aanwijsbare reden de geest gegeven!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+Het USB-apparaat\n\n\33b%s\33n\n\nis verwijderd!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+Een USB-apparaat is verwijderd,\nmaar ik ben zijn naam vergeten.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Doei!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Alle machtig!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- The Poseidon Popup Provider\n\nGeschreven door Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+O nee!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Verdorie!\n\nIk heb mijn best gedaan om Trident te laden,\nmaar ergens zat kryptoniet!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

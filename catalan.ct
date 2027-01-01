@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language català
+## codeset 0
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Obre finestres empipadores
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Projecte
+; Project
+;
+MSG_MENU_ABOUT
+Sobre...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Tancar
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Paràmetres
+; Settings
+;
+MSG_MENU_TRIDENT
+Obre Trident
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+Paràmetres de MUI
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Finestres emergents de Poseidon
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Missatges
+; Messages
+;
+MSG_POPO_HOLD
+Un moment
+; Hold on
+;
+MSG_POPO_SAVE
+Desa les preferències
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Tancar
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+S'ha detectat un dispositiu USB nou:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bAVÍS: S'ha detectat una alimentació insuficient!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bAVÍS: Sembla que el dispositiu és mort!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Està vinculat a \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Cap classe no sembla fer-se'n càrrec (encara)!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Estableix les preferències del dispositiu
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Canvia les preferències del dispositiu
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Estableix les preferències de la classe
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Canvia les preferències de la classe
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Desactiva el port
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Cicle d'alimentació del port
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Prou finestres emergents!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Continua
+; Continue
+;
+MSG_POPUP_IGNORE
+Ignora
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bEs talla i es restableix automàticament l'alimentació del port!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bEs desactiva automàticament el port!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Soldat desconegut
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bAVÍS: S'ha detectat ALIMENTACIÓ INSUFICIENT\33n\n\nper al dispositiu USB\n\n\33b%s\33n\n\ni ja ha \33bpassat a millor vida\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bAVÍS: S'ha detectat ALIMENTACIÓ INSUFICIENT\33n\n\nper al dispositiu USB\n\n\33b%s\33n\n\ni això podria provocar errors!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bAVÍS: DISPOSITIU MORT!\33n\n\nEl dispositiu USB\n\n\33b%s\33n\n\nha passat a millor vida sense cap motiu aparent!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+El dispositiu USB\n\n\33b%s\33n\n\ns'ha retirat!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+S'ha retirat un dispositiu USB,\nperò no en recordo el nom.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Adeu-siau!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Caram!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- The Poseidon Popup Provider\n\nEscrit per Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Oh, no!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Vatua!\n\nHe fet mans i mànigues per carregar Trident,\nperò hi havia kriptonita en algun lloc!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;
