@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language português
+## codeset 0
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Abre janelas irritantes
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Projecto
+; Project
+;
+MSG_MENU_ABOUT
+Acerca de...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Fechar
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Configurações
+; Settings
+;
+MSG_MENU_TRIDENT
+Abrir Trident
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+Definições MUI
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Janelas de aviso do Poseidon
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Mensagens
+; Messages
+;
+MSG_POPO_HOLD
+Um momento
+; Hold on
+;
+MSG_POPO_SAVE
+Guardar preferências
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Fechar
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+Foi detectado um novo dispositivo USB:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bAVISO: Detectada uma situação de baixa energia!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bAVISO: O dispositivo parece estar morto!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Está associado a \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Nenhuma classe parece assumir a responsabilidade (ainda)!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Definir preferências do dispositivo
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Alterar preferências do dispositivo
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Definir preferências da classe
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Alterar preferências da classe
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Desactivar porta
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Religar porta
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Sem janelas de aviso!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Continuar
+; Continue
+;
+MSG_POPUP_IGNORE
+Ignorar
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bA religar automaticamente a porta!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bA desactivar automaticamente a porta!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Soldado desconhecido
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bAVISO: Detectada uma situação de BAIXA ENERGIA\33n\n\npara o dispositivo USB\n\n\33b%s\33n\n\ne já \33bdeu o berro\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bAVISO: Detectada uma situação de BAIXA ENERGIA\33n\n\npara o dispositivo USB\n\n\33b%s\33n\n\ne isto pode causar falhas!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bAVISO: DISPOSITIVO MORTO!\33n\n\nO dispositivo USB\n\n\33b%s\33n\n\ndeu o berro sem razão aparente!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+O dispositivo USB\n\n\33b%s\33n\n\nfoi removido!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+Foi removido um dispositivo USB,\nmas não me lembro do seu nome.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Até logo!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Caramba!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- The Poseidon Popup Provider\n\nEscrito por Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Oh não!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Bolas!\n\nBem me esforcei por carregar o Trident,\nmas havia kryptonite algures!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

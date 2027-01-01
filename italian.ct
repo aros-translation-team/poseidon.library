@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language italiano
+## codeset 0
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Apre finestre fastidiose
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Progetto
+; Project
+;
+MSG_MENU_ABOUT
+Informazioni...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Chiudi
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Impostazioni
+; Settings
+;
+MSG_MENU_TRIDENT
+Apri Trident
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+Impostazioni MUI
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Finestre di Poseidon
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Messaggi
+; Messages
+;
+MSG_POPO_HOLD
+Tieni aperto
+; Hold on
+;
+MSG_POPO_SAVE
+Salva preferenze
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Chiudi
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+È stato rilevato un nuovo dispositivo USB:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bATTENZIONE: alimentazione insufficiente!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bATTENZIONE: il dispositivo sembra guasto!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+È associato a \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Nessuna classe sembra occuparsene (ancora)!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Imposta preferenze del dispositivo
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Modifica preferenze del dispositivo
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Imposta preferenze della classe
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Modifica preferenze della classe
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Disabilita porta
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Spegni e riaccendi la porta
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Basta finestre!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Continua
+; Continue
+;
+MSG_POPUP_IGNORE
+Ignora
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bSpegnimento e riaccensione automatici della porta!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bDisabilitazione automatica della porta!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Milite ignoto
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bATTENZIONE: alimentazione INSUFFICIENTE rilevata\33n\n\nper il dispositivo USB\n\n\33b%s\33n\n\nche è già \33bpassato a miglior vita\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bATTENZIONE: alimentazione INSUFFICIENTE rilevata\33n\n\nper il dispositivo USB\n\n\33b%s\33n\n\ne questo potrebbe causare malfunzionamenti!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bATTENZIONE: DISPOSITIVO GUASTO!\33n\n\nIl dispositivo USB\n\n\33b%s\33n\n\nè passato a miglior vita senza motivo apparente!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+Il dispositivo USB\n\n\33b%s\33n\n\nè stato rimosso!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+È stato rimosso un dispositivo USB,\nma non ricordo il suo nome.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Ciao ciao!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Accipicchia!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- The Poseidon Popup Provider\n\nScritto da Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Oh no!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Accidenti!\n\nHo fatto di tutto per caricare Trident,\nma da qualche parte c'era della kryptonite!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

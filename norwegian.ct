@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language norsk
+## codeset 0
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Åpner irriterende vinduer
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Prosjekt
+; Project
+;
+MSG_MENU_ABOUT
+Om...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Lukk
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Innstillinger
+; Settings
+;
+MSG_MENU_TRIDENT
+Åpne Trident
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+MUI-innstillinger
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Poseidon-sprettoppvinduer
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Meldinger
+; Messages
+;
+MSG_POPO_HOLD
+Vent litt
+; Hold on
+;
+MSG_POPO_SAVE
+Lagre innstillinger
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Lukk
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+En ny USB-enhet ble oppdaget:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bADVARSEL: For lav effekt oppdaget!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bADVARSEL: Enheten ser ut til å være død!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Den er bundet til \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Ingen klasse ser ut til å ta ansvaret (ennå)!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Angi enhetsinnstillinger
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Endre enhetsinnstillinger
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Angi klasseinnstillinger
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Endre klasseinnstillinger
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Deaktiver port
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Slå porten av og på
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Ingen sprettoppvinduer!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Fortsett
+; Continue
+;
+MSG_POPUP_IGNORE
+Ignorer
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bSlår automatisk porten av og på!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bDeaktiverer porten automatisk!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Ukjent soldat
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bADVARSEL: FOR LAV EFFEKT oppdaget\33n\n\nfor USB-enheten\n\n\33b%s\33n\n\nog den har allerede \33btatt kvelden\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bADVARSEL: FOR LAV EFFEKT oppdaget\33n\n\nfor USB-enheten\n\n\33b%s\33n\n\nog dette kan føre til feil!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bADVARSEL: DØD ENHET!\33n\n\nUSB-enheten\n\n\33b%s\33n\n\ntok kvelden uten synlig grunn!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+USB-enheten\n\n\33b%s\33n\n\ner fjernet!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+En USB-enhet er fjernet,\nmen jeg husker ikke hva den heter.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Ha det!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Du verden!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- The Poseidon Popup Provider\n\nSkrevet av Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Å nei!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Søren!\n\nJeg gjorde mitt beste for å laste Trident,\nmen det var kryptonitt et sted!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

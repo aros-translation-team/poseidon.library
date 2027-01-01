@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language suomi
+## codeset 0
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Avaa ärsyttäviä ikkunoita
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Projekti
+; Project
+;
+MSG_MENU_ABOUT
+Tietoa...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Sulje
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Asetukset
+; Settings
+;
+MSG_MENU_TRIDENT
+Avaa Trident
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+MUI-asetukset
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Poseidon-ponnahdusikkunat
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Viestit
+; Messages
+;
+MSG_POPO_HOLD
+Hetkinen
+; Hold on
+;
+MSG_POPO_SAVE
+Tallenna asetukset
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Sulje
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+Uusi USB-laite havaittiin:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bVAROITUS: Havaittu liian vähäinen virransyöttö!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bVAROITUS: Laite näyttää kuolleen!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Se on sidottu luokkaan \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Mikään luokka ei tunnu olevan vastuussa (vielä)!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Määritä laitteen asetukset
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Muuta laitteen asetuksia
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Määritä luokan asetukset
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Muuta luokan asetuksia
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Poista portti käytöstä
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Portin virtakierto
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Ei ponnahdusikkunoita!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Jatka
+; Continue
+;
+MSG_POPUP_IGNORE
+Ohita
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bKatkaistaan ja palautetaan portin virta automaattisesti!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bPoistetaan portti automaattisesti käytöstä!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Tuntematon sotilas
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bVAROITUS: LIIAN VÄHÄINEN VIRRANSYÖTTÖ havaittu\33n\n\nUSB-laitteessa\n\n\33b%s\33n\n\nja se on jo \33bpotkaissut tyhjää\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bVAROITUS: LIIAN VÄHÄINEN VIRRANSYÖTTÖ havaittu\33n\n\nUSB-laitteessa\n\n\33b%s\33n\n\nja tämä voi aiheuttaa toimintahäiriöitä!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bVAROITUS: KUOLLUT LAITE!\33n\n\nUSB-laite\n\n\33b%s\33n\n\npotkaisi tyhjää ilman näkyvää syytä!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+USB-laite\n\n\33b%s\33n\n\non irrotettu!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+USB-laite on irrotettu,\nmutta en muista sen nimeä.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Heippa!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Voi tokkiinsa!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- The Poseidon Popup Provider\n\nKirjoittanut Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Voi ei!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Pahus!\n\nYritin kovasti ladata Tridentin,\nmutta jossain oli kryptoniittia!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

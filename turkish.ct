@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language türkçe
+## codeset 12
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Sinir bozucu pencereler açar
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Proje
+; Project
+;
+MSG_MENU_ABOUT
+Hakkýnda...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Kapat
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Ayarlar
+; Settings
+;
+MSG_MENU_TRIDENT
+Trident'i aç
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+MUI Ayarlarý
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Poseidon Açýlýr Pencereleri
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Mesajlar
+; Messages
+;
+MSG_POPO_HOLD
+Bir dakika
+; Hold on
+;
+MSG_POPO_SAVE
+Ayarlarý kaydet
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Kapat
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+Yeni bir USB aygýtý algýlandý:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bUYARI: Yetersiz güç algýlandý!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bUYARI: Aygýt ölmüþ gibi görünüyor!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Baðlý olduðu sýnýf: \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Görünüþe göre (henüz) hiçbir sýnýf sorumluluðu üstlenmiyor!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Aygýtý ayarla
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Aygýt ayarlarýný deðiþtir
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Sýnýfý ayarla
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Sýnýf ayarlarýný deðiþtir
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Baðlantý noktasýný devre dýþý býrak
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Baðlantý noktasýnýn gücünü kesip aç
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Pencere açma artýk!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Devam et
+; Continue
+;
+MSG_POPUP_IGNORE
+Yoksay
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bBaðlantý noktasýnýn gücü otomatik olarak kesilip açýlýyor!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bBaðlantý noktasý otomatik olarak devre dýþý býrakýlýyor!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Meçhul asker
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bUYARI: YETERSÝZ GÜÇ algýlandý\33n\n\nUSB aygýtý\n\n\33b%s\33n\n\nve aygýt çoktan \33bson nefesini verdi\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bUYARI: YETERSÝZ GÜÇ algýlandý\33n\n\nUSB aygýtý\n\n\33b%s\33n\n\nBu durum arýzalara yol açabilir!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bUYARI: ÖLÜ AYGIT!\33n\n\nUSB aygýtý\n\n\33b%s\33n\n\ngörünürde hiçbir neden yokken son nefesini verdi!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+USB aygýtý\n\n\33b%s\33n\n\nçýkarýldý!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+Bir USB aygýtý çýkarýldý,\nama adýný bir türlü hatýrlayamýyorum.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Güle güle!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Vay canýna!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- Poseidon açýlýr pencere saðlayýcýsý\n\nYazan: Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Eyvah!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Hay aksi!\n\nTrident'i yüklemek için elimden geleni yaptým,\nama bir yerlerde kriptonit vardý!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

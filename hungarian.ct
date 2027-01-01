@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language magyar
+## codeset 5
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Idegesítõ ablakokat nyit
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Projekt
+; Project
+;
+MSG_MENU_ABOUT
+Névjegy...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Bezárás
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Beállítások
+; Settings
+;
+MSG_MENU_TRIDENT
+Trident megnyitása
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+MUI beállítások
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Poseidon felugró ablakok
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Üzenetek
+; Messages
+;
+MSG_POPO_HOLD
+Várj csak
+; Hold on
+;
+MSG_POPO_SAVE
+Beállítások mentése
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Bezárás
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+Új USB-eszköz észlelve:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bFIGYELEM: Elégtelen tápellátás!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bFIGYELEM: Az eszköz halottnak tûnik!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Kötés ehhez: \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Úgy tûnik, (még) egyik osztály sem illetékes!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Eszköz beállítása
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Eszközbeállítások módosítása
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Osztály beállítása
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Osztálybeállítások módosítása
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Port letiltása
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Port ki-be kapcsolása
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+Ne ugrálj fel!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Folytatás
+; Continue
+;
+MSG_POPUP_IGNORE
+Mellõzés
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bPort automatikus ki-be kapcsolása!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bPort automatikus letiltása!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Ismeretlen katona
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bFIGYELEM: ELÉGTELEN TÁPELLÁTÁS\33n\n\nAz USB-eszköz:\n\n\33b%s\33n\n\nés már \33bki is nyúlt\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bFIGYELEM: ELÉGTELEN TÁPELLÁTÁS\33n\n\nAz USB-eszköz:\n\n\33b%s\33n\n\nEz hibákat okozhat!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bFIGYELEM: HALOTT ESZKÖZ!\33n\n\nAz USB-eszköz:\n\n\33b%s\33n\n\nlátszólag minden ok nélkül kinyúlt!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+Az USB-eszközt\n\n\33b%s\33n\n\neltávolították!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+Egy USB-eszközt eltávolítottak,\nde nem jut eszembe a neve.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Pá-pá!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+Azt a mindenit!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- A Poseidon felugró ablakainak szolgáltatója\n\nÍrta Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Jaj, ne!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+A fenébe!\n\nMindent megtettem, hogy betöltsem a Tridentet,\nde valahol kriptonit lehetett!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;

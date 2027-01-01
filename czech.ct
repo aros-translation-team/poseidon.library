@@ -1,0 +1,180 @@
+## version $VER: poseidon.catalog 1.0 (26.12.2026)
+## language czech
+## codeset 5
+;
+MSG_APP_TITLE
+PoPo -- Poseidon Popup Provider
+; PoPo -- Poseidon Popup Provider
+;
+MSG_APP_DESC
+Otevírá otravná okna
+; Opens annoying windows
+;
+MSG_MENU_PROJECT
+Projekt
+; Project
+;
+MSG_MENU_ABOUT
+O programu...
+; About...
+;
+MSG_MENU_SC_ABOUT
+?
+; ?
+;
+MSG_MENU_CLOSE
+Zavøít
+; Close
+;
+MSG_MENU_SC_CLOSE
+Q
+; Q
+;
+MSG_MENU_SETTINGS
+Nastavení
+; Settings
+;
+MSG_MENU_TRIDENT
+Otevøít Trident
+; Open Trident
+;
+MSG_MENU_SC_TRIDENT
+O
+; O
+;
+MSG_MENU_MUISETTINGS
+Nastavení MUI
+; MUI Settings
+;
+MSG_MENU_SC_MUISETTINGS
+M
+; M
+;
+MSG_WINDOW_TITLE
+Vyskakovací okna Poseidonu
+; Poseidon Popups
+;
+MSG_POPO_MESSAGES
+Zprávy
+; Messages
+;
+MSG_POPO_HOLD
+Moment
+; Hold on
+;
+MSG_POPO_SAVE
+Ulo¾it nastavení
+; Save Prefs
+;
+MSG_POPO_CLOSE
+Zavøít
+; Close
+;
+MSG_POPUP_NEW_DEVICE
+Bylo zji¹tìno nové zaøízení USB:\n\n\33b%s\33n\n\n
+; A new USB device was detected:\n\n\33b%s\33n\n\n
+;
+MSG_POPUP_LOWPOWER_WARNING
+\n\n\33bVAROVÁNÍ: Zji¹tìno nedostateèné napájení!
+; \n\n\33bWARNING: Detected low power situation!
+;
+MSG_POPUP_DEAD_WARNING
+\n\n\33bVAROVÁNÍ: Zaøízení je zøejmì mrtvé!
+; \n\n\33bWARNING: Device seems to be dead!
+;
+MSG_POPUP_BOUND_TO
+Je propojeno s \33b%s\33n
+; It is bound to \33b%s\33n
+;
+MSG_POPUP_NO_BINDING
+Zdá se, ¾e se o nìj (zatím) ¾ádná tøída nestará!
+; No class seems responsible (yet)!
+;
+MSG_POPUP_SET_DEVICE_PREFS
+Nastavit pøedvolby zaøízení
+; Set Device Prefs
+;
+MSG_POPUP_CHANGE_DEVICE_PREFS
+Zmìnit pøedvolby zaøízení
+; Change Device Prefs
+;
+MSG_POPUP_SET_CLASS_PREFS
+Nastavit pøedvolby tøídy
+; Set Class Prefs
+;
+MSG_POPUP_CHANGE_CLASS_PREFS
+Zmìnit pøedvolby tøídy
+; Change Class Prefs
+;
+MSG_POPUP_DISABLE_PORT
+Vypnout port
+; Disable Port
+;
+MSG_POPUP_POWERCYCLE_PORT
+Reaktivovat port
+; Powercycle Port
+;
+MSG_POPUP_INHIBIT
+®ádná vyskakovací okna!
+; No PopUps!
+;
+MSG_POPUP_CONTINUE
+Pokraèovat
+; Continue
+;
+MSG_POPUP_IGNORE
+Ignorovat
+; Ignore
+;
+MSG_POPUP_AUTO_POWERCYCLE
+\n\n\33bAutomatické vypnutí a zapnutí napájení portu!\33n
+; \n\n\33bAutomatically powercycling port!\33n
+;
+MSG_POPUP_AUTO_DISABLE
+\n\n\33bAutomatické vypnutí portu!\33n
+; \n\n\33bAutomatically disabling port!\33n
+;
+MSG_POPUP_UNKNOWN_DEVICE
+Neznámý vojín
+; Unknown Soldier
+;
+MSG_POPUP_LOWPOWER_DEAD
+\33bVAROVÁNÍ: NEDOSTATEÈNÉ NAPÁJENÍ\33n\n\nzaøízení USB\n\n\33b%s\33n\n\nkteré u¾ \33bnatáhlo baèkory\33n!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand it has \33bdropped dead already\33n!%s
+;
+MSG_POPUP_LOWPOWER
+\33bVAROVÁNÍ: NEDOSTATEÈNÉ NAPÁJENÍ\33n\n\nzaøízení USB\n\n\33b%s\33n\n\nco¾ mù¾e zpùsobit poruchy!%s
+; \33bWARNING: Detected LOW POWER situation\33n\n\nfor USB device\n\n\33b%s\33n\n\nand this might cause failures!%s
+;
+MSG_POPUP_DEAD
+\33bVAROVÁNÍ: MRTVÉ ZAØÍZENÍ!\33n\n\nZaøízení USB\n\n\33b%s\33n\n\nnatáhlo baèkory bez zjevné pøíèiny!%s
+; \33bWARNING: DEAD DEVICE!\33n\n\nUSB device\n\n\33b%s\33n\n\ndropped dead for no apparent reason!%s
+;
+MSG_POPUP_REMOVED
+Zaøízení USB\n\n\33b%s\33n\n\nbylo odpojeno!
+; The USB device\n\n\33b%s\33n\n\nhas been removed!
+;
+MSG_POPUP_REMOVED_UNKNOWN
+Zaøízení USB bylo odpojeno,\nale nemohu si vzpomenout na jeho název.
+; An USB device has been removed,\nbut I cannot recall its name.
+;
+MSG_POPUP_BYE
+Pa pa!
+; Bye bye!
+;
+MSG_ACTION_ABOUT_TITLE
+No páni!
+; Blimey!
+;
+MSG_ACTION_ABOUT_TEXT
+PoPo -- Poseidon Popup Provider\n\nNapsal Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+; PoPo -- The Poseidon Popup Provider\n\nWritten by Chris Hodges.\n\nWichtig ist, was hinten rauskommt (Helmut Kohl).
+;
+MSG_ACTION_TRIDENT_ERROR_TITLE
+Ale ne!
+; Oh no!
+;
+MSG_ACTION_TRIDENT_ERROR_TEXT
+Sakra!\n\nSna¾il jsem se naèíst Trident, co to ¹lo,\nale nìkde musel být kryptonit!
+; Bugger!\n\nI tried hard to load Trident,\nbut there was Cryptonite somewhere!
+;
